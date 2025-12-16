@@ -1,0 +1,5 @@
+{
+  "name": "StudyFlow",
+  "description": "A scientific learning management system using the SM-2 algorithm for spaced repetition and document segmentation.",
+  "requestFramePermissions": []
+}
